@@ -1,0 +1,10 @@
+[projects."/workspace"]
+trust_level = "trusted"
+
+[model_providers.lms]
+name = "LM Studio"
+base_url = "http://host.docker.internal:1234/v1"
+
+[profiles.lms]
+model_provider = "lms"
+model = "lms"

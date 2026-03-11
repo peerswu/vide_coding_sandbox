@@ -1,0 +1,20 @@
+{
+  "numStartups": 1,
+  "tipsHistory": {
+    "new-user-warmup": 1,
+    "plan-mode-for-complex-tasks": 1
+  },
+  "firstStartTime": "2026-03-05T00:46:55.135Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "userID": "1db1ffecb476b7769c895a2bf6fc6749e1b62a23c4a6991b5c4c744123cb767b",
+  "cachedChromeExtensionInstalled": false,
+  "changelogLastFetched": 1772671615549,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.63",
+  "projects": {
+  },
+  "lastReleaseNotesSeen": "2.1.63",
+  "officialMarketplaceAutoInstallAttempted": true,
+  "officialMarketplaceAutoInstalled": true
+}
